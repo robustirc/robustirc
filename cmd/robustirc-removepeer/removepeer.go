@@ -152,7 +152,7 @@ func main() {
 	}
 
 	if err := remove(servers[0], *removePeer); err != nil {
-		glog.Errorf(err.Error())
+		glog.Errorf("%v", err)
 		os.Exit(1)
 	}
 	log.Printf("Node %q removed. It is now safe to kill the robustirc process on that node and remove the data.\n", *removePeer)
